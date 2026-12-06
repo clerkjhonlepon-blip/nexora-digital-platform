@@ -1,1 +1,148 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NEXORA Digital Platform - Match and Type gaming platform.">
+  <meta name="theme-color" content="#101B35">
+  <title>NEXORA DIGITAL PLATFORM</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <h2>NEXORA</h2>
+    <span>DIGITAL PLATFORM</span>
+  </header>
+
+  <main class="container">
+
+    <!-- LOGIN -->
+    <section id="loginPage" class="page">
+      <h1>Welcome Back!</h1>
+      <p>Login to your NEXORA account.</p>
+
+      <form id="loginForm">
+        <input id="loginEmail" type="email"
+          placeholder="Email Address" required>
+
+        <input id="loginPassword" type="password"
+          placeholder="Password" required>
+
+        <button type="submit">LOGIN</button>
+      </form>
+
+      <p>Don't have an account?
+        <a href="#" id="showRegister">Register</a>
+      </p>
+    </section>
+
+    <!-- REGISTER -->
+    <section id="registerPage" class="page hidden">
+      <h1>Create Account</h1>
+      <p>Join NEXORA today!</p>
+
+      <form id="registerForm">
+        <input id="registerUsername" type="text"
+          placeholder="Username" required>
+
+        <input id="registerEmail" type="email"
+          placeholder="Email Address" required>
+
+        <input id="registerPassword" type="password"
+          placeholder="Password (minimum 8 characters)"
+          minlength="8" required>
+
+        <button type="submit">REGISTER</button>
+      </form>
+
+      <p>Already registered?
+        <a href="#" id="showLogin">Login</a>
+      </p>
+    </section>
+
+    <!-- DASHBOARD -->
+    <section id="dashboardPage" class="page hidden">
+      <h1>Dashboard</h1>
+      <p>Welcome, <strong id="welcomeName">User</strong>!</p>
+
+      <div class="dashboard-grid">
+        <div class="card">
+          <h3>My Points</h3>
+          <h2 id="pointsDisplay">0</h2>
+        </div>
+
+        <div class="card">
+          <h3>Wallet Points</h3>
+          <h2 id="walletDisplay">0</h2>
+        </div>
+      </div>
+
+      <button id="gameButton">PLAY MATCH & TYPE</button>
+      <button id="profileButton" class="secondary">
+        MY PROFILE
+      </button>
+      <button id="walletButton" class="secondary">
+        MY WALLET
+      </button>
+      <button id="logoutButton" class="logout">
+        LOG OUT
+      </button>
+    </section>
+
+    <!-- PROFILE -->
+    <section id="profilePage" class="page hidden">
+      <h1>My Profile</h1>
+      <p>Username: <strong id="profileUsername"></strong></p>
+      <p>Email: <strong id="profileEmail"></strong></p>
+      <button class="backButton">BACK TO DASHBOARD</button>
+    </section>
+
+    <!-- MATCH AND TYPE -->
+    <section id="gamePage" class="page hidden">
+      <h1>Match & Type</h1>
+      <p>Type the exact letter and number combination.</p>
+
+      <div class="game-box">
+        <h2 id="gameQuestion">A7K9P2</h2>
+        <input id="gameAnswer" type="text"
+          placeholder="Type the combination"
+          autocomplete="off">
+        <button id="submitAnswer">SUBMIT ANSWER</button>
+        <p id="gameMessage"></p>
+      </div>
+
+      <button class="backButton">BACK TO DASHBOARD</button>
+    </section>
+
+    <!-- WALLET -->
+    <section id="walletPage" class="page hidden">
+      <h1>My Wallet</h1>
+      <h2 id="walletBalance">0 Points</h2>
+
+      <p>Demo points only. No real-money transactions.</p>
+
+      <button id="cashInButton">CASH-IN REQUEST</button>
+      <button id="cashOutButton">CASH-OUT REQUEST</button>
+
+      <div id="walletMessage"></div>
+
+      <button class="backButton">BACK TO DASHBOARD</button>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 NEXORA DIGITAL PLATFORM</p>
+    <p>Match. Type. Play.</p>
+  </footer>
+
+  <!-- SUPABASE LIBRARY -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+  <!-- WEBSITE JAVASCRIPT -->
+  <script src="script.js"></script>
+
+</body>
+</html>
